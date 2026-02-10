@@ -1,0 +1,5 @@
+li=list(map(int,input().split()))
+l50=list(filter(lambda x:x<50,li))
+b50_74=list(filter(lambda x:x>=50 and x<=74,li))
+l75=list(filter(lambda x:x>75,li))
+print(l50,b50_74,l75)

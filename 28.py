@@ -1,0 +1,5 @@
+l1=input().split()
+l2=list(map(int,input().split()))
+r=zip(l1,l2)
+s=sorted(r,key= lambda x:x[1],reverse=True)
+print(s)

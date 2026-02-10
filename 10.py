@@ -1,0 +1,5 @@
+names=list(input().split())
+marks=list(map(int,input().split()))
+jk=list(zip(names,marks))
+result=sorted(jk,key=lambda x:x[1],reverse=True)
+print(result)

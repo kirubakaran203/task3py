@@ -1,0 +1,5 @@
+li = list(map(int, input().split()))
+e =list(filter(lambda x: x % 2 == 0, li))
+o=list(filter(lambda x:x%2!=0,li))
+print(e)
+print(o)

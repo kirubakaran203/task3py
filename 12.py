@@ -1,0 +1,6 @@
+li=list(map(int,input().split()))
+m=max(li)
+n=min(li)
+a=sum(li)/len(li)
+tup=(m,n,a)
+print(tup)
